@@ -1,7 +1,7 @@
 Passionate about building apps for education, work and entertainment.
 
 EdTech:
-* <a href="https://funclass.games">FunClass.games</a> - interactive website build with variery classroom games for teachers.
+* <a href="https://funclass.games">FunClass.games</a> - a platform for teachers: customizable classroom activities ready to be made, printed, and/or played on projector.
 
 Extensions:
 * <a href="https://chromewebstore.google.com/detail/fill-in-the-blank-generat/cogjebcdchokgfhdbagcgkfeblacndci">Fill in the Blank Generator</a> - a tool for teachers to create a ready gap-fill worksheet from any webpage. Chrome extension

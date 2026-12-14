@@ -1,9 +1,12 @@
-Extensions:
-* <a href="https://chromewebstore.google.com/detail/fill-in-the-blank-generat/cogjebcdchokgfhdbagcgkfeblacndci">Fill in the Blank Generator</a> - a Chrome extension for English teachers. Highlight a text on any page and get a gap-fill worksheet with an answer key
-*  <a href="https://chromewebstore.google.com/detail/Export%20ChatGPT%20Conversation/aighdeikamhkemngfanhnamdlpoceimo">Export ChatGPT Conversation</a> - export AI chats in one click 
-* <a href="https://chromewebstore.google.com/detail/minimalist-timer/miknhphoakphfhgjajhkalmpdnadkeic?hl=en">Brown Noise Generator </a> - warm sound focus timer for work and study 
+EdTech:
+* <a href="https://funclass.games">FunClass.games</a> - interactive website build with variery classroom games for teachers.
 
-Web apps:
+Extensions:
+* <a href="https://chromewebstore.google.com/detail/fill-in-the-blank-generat/cogjebcdchokgfhdbagcgkfeblacndci">Fill in the Blank Generator</a> - a tool for teachers to create a ready gap-fill worksheet from any webpage. Chrome extension
+*  <a href="https://chromewebstore.google.com/detail/Export%20ChatGPT%20Conversation/aighdeikamhkemngfanhnamdlpoceimo">Export ChatGPT Conversation</a> - chatgpt chat exporter, Chrome extension
+* <a href="https://chromewebstore.google.com/detail/minimalist-timer/miknhphoakphfhgjajhkalmpdnadkeic?hl=en">Brown Noise Generator </a> -  acoustic noise widget to focus for work and study. Chrome exttension
+
+Other web apps
 *  <a href="https://logozvuk.com/">Logozvuk</a> - worksheet generator for speech therapists to develop session plans
 
 

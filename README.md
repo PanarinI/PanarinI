@@ -1,3 +1,5 @@
+Passionate about building apps for education, work and entertainment.
+
 EdTech:
 * <a href="https://funclass.games">FunClass.games</a> - interactive website build with variery classroom games for teachers.
 

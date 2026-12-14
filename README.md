@@ -1,4 +1,4 @@
-Passionate about building apps for education, work and entertainment.
+Building apps for education, work and entertainment.
 
 EdTech:
 * <a href="https://funclass.games">FunClass.games</a> - a platform for teachers: customizable classroom activities ready to be made, printed, and/or played on projector.
